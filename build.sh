@@ -8,4 +8,4 @@ haxe build.hxml
 
 echo "---- 2. copying to mods folder..."
 mkdir -p "$MOD_DIR"
-cp -f bin/HaxeExampleMod.jar "$MOD_DIR/$NAME.jar"
+cp -f bin/Mod.jar "$MOD_DIR/$NAME.jar"
